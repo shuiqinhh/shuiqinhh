@@ -63,11 +63,11 @@
 
 <svg y="330" xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="calendar-title calendar-desc">
 <title id="calendar-title">GitHub contributions</title>
-<desc id="calendar-desc">shuiqinhh public GitHub contributions, 2025-11-30 to 2026-11-30. Darker ink means more contributions.</desc>
+<desc id="calendar-desc">shuiqinhh public GitHub contributions, 2025-11-30 to 2026-12-01. Darker ink means more contributions.</desc>
 <rect width="900" height="250" fill="#F5F2EA"/>
 <defs><filter id="calendar-soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.55"/></filter></defs>
 <style>.calendar-week{animation:calendar-breathe 19s ease-in-out infinite}@keyframes calendar-breathe{0%,100%{opacity:.72}35%,70%{opacity:1}}@media(prefers-reduced-motion:reduce){.calendar-week{animation:none}}</style>
-<text x="790.6" y="37" text-anchor="end" font-family="Georgia,serif" font-size="10" letter-spacing="1.1" fill="#989C92">2025.11 — 2026.11</text>
+<text x="790.6" y="37" text-anchor="end" font-family="Georgia,serif" font-size="10" letter-spacing="1.1" fill="#989C92">2025.11 — 2026.12</text>
 <text x="109.4" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">12</text>
 <text x="161.8" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">01</text>
 <text x="227.3" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">02</text>
@@ -80,6 +80,7 @@
 <text x="620.3" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">09</text>
 <text x="672.7" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">10</text>
 <text x="738.2" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">11</text>
+<text x="790.6" y="68" font-family="Georgia,serif" font-size="9" fill="#A0A497">12</text>
 <g class="calendar-week" style="animation-delay:0.00s">
 <g><title>2025-11-30: 0 contributions</title>
 <circle cx="109.4" cy="89.0" r="2.8" fill="#E1DED5"/></g>
@@ -933,7 +934,7 @@
 <circle cx="698.9" cy="89.0" r="2.8" fill="#E1DED5"/></g>
 <g><title>2026-10-12: 0 contributions</title>
 <circle cx="698.9" cy="102.1" r="2.8" fill="#E1DED5"/></g>
-<g><title>2026-10-13: 4 contributions</title>
+<g><title>2026-10-13: 5 contributions</title>
 <circle cx="698.9" cy="115.2" r="3.6" fill="#959A90" opacity=".24" filter="url(#calendar-soft)"/>
 <circle cx="698.9" cy="115.2" r="3.15" fill="#959A90"/></g>
 <g><title>2026-10-14: 2 contributions</title>
@@ -1063,6 +1064,8 @@
 <circle cx="790.6" cy="89.0" r="3.15" fill="#C6C4BA"/></g>
 <g><title>2026-11-30: 0 contributions</title>
 <circle cx="790.6" cy="102.1" r="2.8" fill="#E1DED5"/></g>
+<g><title>2026-12-01: 0 contributions</title>
+<circle cx="790.6" cy="115.2" r="2.8" fill="#E1DED5"/></g>
 </g>
 </svg>
 
